@@ -1,0 +1,208 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #222;
+}
+
+header {
+    background: #171717;
+    color: white;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    color: #d9a526;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    display: block;
+    font-size: 11px;
+    color: white;
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #e5ad29;
+}
+
+.hero {
+    min-height: 600px;
+    background:
+    linear-gradient(
+        90deg,
+        rgba(0,0,0,.85),
+        rgba(0,0,0,.3)
+    ),
+    url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1600");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: clamp(40px, 7vw, 75px);
+    margin: 20px 0;
+}
+
+.hero-content h1 span {
+    color: #e0a927;
+}
+
+.gold {
+    color: #e0a927;
+    letter-spacing: 4px;
+}
+
+.hero-content p {
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 30px;
+    background: #dca52c;
+    color: #111;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section:not(.hero) {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+.service-card {
+    background: #f4f4f4;
+    padding: 40px 20px;
+    border-bottom: 4px solid #dca52c;
+}
+
+.service-card h3 {
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    line-height: 1.6;
+}
+
+.project-gallery {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.project-gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.contact form {
+    max-width: 600px;
+    margin: 30px auto;
+    text-align: left;
+}
+
+.contact form p {
+    margin-bottom: 15px;
+}
+
+.contact input,
+.contact textarea,
+.contact select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    margin-top: 7px;
+}
+
+.contact button {
+    background: #dca52c;
+    padding: 15px 30px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.success {
+    color: green;
+    margin: 15px;
+}
+
+footer {
+    background: #171717;
+    color: white;
+    text-align: center;
+    padding: 40px;
+    line-height: 2;
+}
+
+footer h3 {
+    color: #dca52c;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+}
