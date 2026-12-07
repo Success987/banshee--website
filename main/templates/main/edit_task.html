@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Task</title>
+</head>
+<body style="font-family: Arial; background: #f1f5f9; padding: 30px;">
+
+<div style="max-width: 650px; margin: auto; background: white; padding: 30px; border-radius: 12px;">
+
+    <h2>Edit Task</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit" style="background: #2563eb; color: white; padding: 12px 20px; border: none; border-radius: 6px;">
+            Update Task
+        </button>
+
+        <a href="{% url 'task_list' %}">Back</a>
+    </form>
+
+</div>
+
+</body>
+</html>

@@ -1,156 +1,16 @@
 
-{% load static %}
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>Banshee Group Limited</title>
-
-    <link rel="stylesheet"
-          href="{% static 'style.css' %}">
+    <title>Dashboard Test</title>
 </head>
+<body style="background:#f0f5ff; padding:50px;">
 
-<body>
+    <h1 style="color:blue;">
+        Welcome to My Django Dashboard!
+    </h1>
 
-<header>
-    <div class="logo">
-        BANSHEE <span>GROUP LIMITED</span>
-    </div>
-
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </nav>
-</header>
-
-<section class="hero" id="home">
-
-    <div class="hero-content">
-
-        <p class="gold">BUILDING THE FUTURE</p>
-
-        <h1>
-            WE BUILD YOUR
-            <span>DREAMS</span>
-        </h1>
-
-        <p>
-            Banshee Group Limited
-            <br>
-            It's All About Construction.
-        </p>
-
-        <a href="#contact" class="btn">
-            GET A QUOTE
-        </a>
-
-    </div>
-
-</section>
-
-<section class="about" id="about">
-
-    <h2>ABOUT US</h2>
-
-    <p>
-        Welcome to Banshee Group Limited.
-        We are committed to delivering quality
-        construction solutions with professionalism,
-        dedication and excellence.
-    </p>
-
-</section>
-
-<section class="services" id="services">
-
-    <h2>OUR SERVICES</h2>
-
-    <div class="service-container">
-
-        <div class="service-card">
-            <h3>Construction</h3>
-            <p>Professional construction solutions.</p>
-        </div>
-
-        <div class="service-card">
-            <h3>Building</h3>
-            <p>Quality building and development.</p>
-        </div>
-
-        <div class="service-card">
-            <h3>Renovation</h3>
-            <p>Modern renovation solutions.</p>
-        </div>
-
-        <div class="service-card">
-            <h3>Project Management</h3>
-            <p>Reliable project management services.</p>
-        </div>
-
-    </div>
-
-</section>
-
-<section class="projects" id="projects">
-
-    <h2>OUR PROJECTS</h2>
-
-    <p>
-        Quality is our priority.
-        Explore our construction projects.
-    </p>
-
-    <div class="project-gallery">
-        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=700"
-             alt="Modern building">
-
-        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=700"
-             alt="Construction work">
-
-        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=700"
-             alt="Construction site">
-    </div>
-
-</section>
-
-<section class="contact" id="contact">
-
-    <h2>CONTACT US</h2>
-
-    <p>Let's discuss your next construction project.</p>
-
-    {% if messages %}
-        {% for message in messages %}
-            <p class="success">{{ message }}</p>
-        {% endfor %}
-    {% endif %}
-
-    <form method="POST">
-        {% csrf_token %}
-
-        {{ form.as_p }}
-
-        <button type="submit">
-            SEND INQUIRY
-        </button>
-    </form>
-
-</section>
-
-<footer>
-    <h3>BANSHEE GROUP LIMITED</h3>
-
-    <p>It's All About Construction</p>
-
-    <p>© 2026 Banshee Group Limited.
-       All Rights Reserved.</p>
-</footer>
+    <h2>Dashboard is Working Successfully.</h2>
 
 </body>
 </html>
