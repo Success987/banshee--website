@@ -47,22 +47,11 @@ nav a:hover {
 }
 
 .hero {
-    min-height: 600px;
     background:
-    linear-gradient(
-        90deg,
-        rgba(0,0,0,.85),
-        rgba(0,0,0,.3)
-    ),
-    url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1600");
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("C:\Users\Asus\OneDrive - University of the West of Scotland\Desktop\Suburban House Extension Under Construction.png") center center / cover no-repeat;
 
-    background-size: cover;
-    background-position: center;
-
-    display: flex;
-    align-items: center;
-    padding: 70px 10%;
-    color: white;
+    min-height: 600px;
 }
 
 .hero-content h1 {
