@@ -212,3 +212,46 @@ footer h3 {
     padding-top: 15px;
     text-align: center;
 }
+
+.contact {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    background: #111;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contact-details {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 35px auto;
+}
+
+.contact-item {
+    padding: 25px;
+    min-width: 260px;
+    background: #222;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.contact-item h3 {
+    color: #f5b400;
+    margin-bottom: 15px;
+}
+
+.contact-item a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.contact-item a:hover {
+    color: #f5b400;
+    text-decoration: underline;
+}
