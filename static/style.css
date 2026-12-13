@@ -388,3 +388,20 @@ footer h3 {
         text-align: center;
     }
 }
+
+.whatsapp-button {
+    position: fixed !important;
+    right: 25px !important;
+    bottom: 25px !important;
+    z-index: 999999 !important;
+    display: inline-block !important;
+    background: #25D366 !important;
+    color: #ffffff !important;
+    padding: 15px 22px !important;
+    border-radius: 50px !important;
+    text-decoration: none !important;
+    font-weight: bold !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
