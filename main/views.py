@@ -9,9 +9,10 @@ from django.db.models import Q
 from main import models
 from main.models import Inquiry, Project
 from .forms import InquiryForm, ProjectForm
-from main.models import Inquiry, Project, Task
+from main.models import Inquiry, Project, Task, Testimonial
 from .forms import InquiryForm, ProjectForm, TaskForm
 from django.utils import timezone
+
 
 def home(request):
 
@@ -33,11 +34,19 @@ def home(request):
     else:
         form = InquiryForm()
 
+    testimonials = Testimonial.objects.filter(
+        is_active=True
+    ).order_by('-created_at')
+
     return render(
         request,
         'index.html',
-        {'form': form}
+        {
+            'form': form,
+            'testimonials': testimonials,
+        }
     )
+
     
 
 

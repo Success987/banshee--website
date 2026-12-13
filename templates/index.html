@@ -176,6 +176,52 @@
 </section>
 
 
+
+<!-- Customer Testimonials Section -->
+<section class="testimonials" id="testimonials">
+
+    <h2>WHAT OUR CLIENTS SAY</h2>
+
+    <p class="testimonial-subtitle">
+        We value our customers and their feedback.
+    </p>
+
+    <div class="testimonial-container">
+
+        {% for testimonial in testimonials %}
+
+        <div class="testimonial-card">
+
+            <div class="stars">
+                {% for star in "12345" %}
+                    {% if forloop.counter <= testimonial.rating %}
+                        ★
+                    {% else %}
+                        ☆
+                    {% endif %}
+                {% endfor %}
+            </div>
+
+            <p>{{ testimonial.review }}</p>
+
+            <h3>{{ testimonial.customer_name }}</h3>
+
+            <span>Our Client</span>
+
+        </div>
+
+        {% empty %}
+
+        <p>No customer reviews available yet.</p>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+
+
 <section class="contact" id="contact">
 
     <h2>CONTACT US</h2>

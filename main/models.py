@@ -91,3 +91,26 @@ class Task(models.Model):
     def __str__(self):
         return self.task_name
 
+
+
+class Testimonial(models.Model):
+
+    customer_name = models.CharField(max_length=100)
+
+    review = models.TextField()
+
+    rating = models.PositiveSmallIntegerField(
+        default=5,
+        validators=[
+            MinValueValidator(1),
+            MaxValueValidator(5)
+        ]
+    )
+
+    is_active = models.BooleanField(default=True)
+
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    def __str__(self):
+        return self.customer_name
+
