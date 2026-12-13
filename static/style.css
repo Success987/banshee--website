@@ -47,10 +47,12 @@ nav a:hover {
 }
 
 .hero {
-    background:
+    background-image:
         linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
-        url("construction-bg.png") center center / cover no-repeat;
-
+        url("construction-bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     min-height: 600px;
 }
 
