@@ -15,6 +15,14 @@
 
 <body>
 
+    <div id="pageLoader">
+        <div class="loader-content">
+            <h2>BANSHEE <span>GROUP LIMITED</span></h2>
+            <div class="loader-bar"></div>
+            <p>Building Your Dreams...</p>
+        </div>
+    </div>
+
 <header>
     <div class="logo">
         BANSHEE <span>GROUP LIMITED</span>
@@ -260,7 +268,12 @@
 
 </footer>
 
-<a href="https://wa.me/447795343272"
+<button id="scrollToTop" title="Go to top">
+    ↑
+</button>
+
+
+<a href="https://wa.me/447795343272?text=Hello%20Banshee%20Group%20Limited,%20I%20am%20interested%20in%20your%20construction%20services.%20Could%20you%20please%20provide%20more%20information."
    class="whatsapp-button"
    target="_blank"
    rel="noopener noreferrer"
@@ -291,6 +304,47 @@
 
     <span class="whatsapp-tooltip">Chat with us</span>
 </a>
+
+
+<script>
+    const scrollButton = document.getElementById("scrollToTop");
+
+    window.addEventListener("scroll", function () {
+        if (window.scrollY > 300) {
+            scrollButton.style.display = "block";
+        } else {
+            scrollButton.style.display = "none";
+        }
+    });
+
+    scrollButton.addEventListener("click", function () {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    });
+</script>
+
+
+<script>
+    const loaderStart = Date.now();
+    
+    window.addEventListener("load", function () {
+        const loader = document.getElementById("pageLoader");
+    
+        const elapsed = Date.now() - loaderStart;
+        const remaining = Math.max(2000 - elapsed, 0);
+    
+        setTimeout(function () {
+            loader.style.opacity = "0";
+    
+            setTimeout(function () {
+                loader.style.display = "none";
+            }, 500);
+    
+        }, remaining);
+    });
+    </script>
 
 </body>
 </html>

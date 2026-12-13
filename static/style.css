@@ -446,3 +446,81 @@ footer h3 {
         box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
     }
 }
+
+#scrollToTop {
+    position: fixed;
+    bottom: 100px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    background: #f5b400;
+    color: #111;
+    border: none;
+    border-radius: 50%;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    display: none;
+    z-index: 99998;
+    transition: 0.3s ease;
+}
+
+#scrollToTop:hover {
+    background: #111;
+    color: #f5b400;
+    transform: translateY(-5px);
+}
+
+
+#pageLoader {
+    position: fixed;
+    inset: 0;
+    background: #111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999999;
+    transition: opacity 0.5s ease;
+}
+
+.loader-content {
+    text-align: center;
+    color: white;
+}
+
+.loader-content h2 {
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.loader-content span {
+    color: #f5b400;
+}
+
+.loader-bar {
+    width: 180px;
+    height: 4px;
+    background: #333;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.loader-bar::after {
+    content: "";
+    display: block;
+    width: 40%;
+    height: 100%;
+    background: #f5b400;
+    animation: loading 1.2s infinite;
+}
+
+.loader-content p {
+    margin-top: 15px;
+    color: #aaa;
+}
+
+@keyframes loading {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(250%); }
+}
