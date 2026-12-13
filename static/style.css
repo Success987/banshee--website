@@ -393,15 +393,38 @@ footer h3 {
     position: fixed !important;
     right: 25px !important;
     bottom: 25px !important;
-    z-index: 999999 !important;
-    display: inline-block !important;
+    width: 60px;
+    height: 60px;
     background: #25D366 !important;
-    color: #ffffff !important;
-    padding: 15px 22px !important;
-    border-radius: 50px !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    z-index: 999999 !important;
     text-decoration: none !important;
-    font-weight: bold !important;
-    visibility: visible !important;
-    opacity: 1 !important;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    transition: 0.3s ease;
 }
 
+.whatsapp-button:hover {
+    transform: scale(1.1);
+    background: #1ebe5d !important;
+}
+
+.whatsapp-tooltip {
+    position: absolute;
+    right: 75px;
+    background: #222;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease;
+}
+
+.whatsapp-button:hover .whatsapp-tooltip {
+    opacity: 1;
+    visibility: visible;
+}
