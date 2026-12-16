@@ -12,6 +12,7 @@ from .forms import InquiryForm, ProjectForm
 from main.models import Inquiry, Project, Task, Testimonial
 from .forms import InquiryForm, ProjectForm, TaskForm
 from django.utils import timezone
+from django.http import HttpResponse
 
 
 def home(request):
@@ -334,3 +335,20 @@ def task_list(request):
         'selected_project': project_id,
         'projects': Project.objects.all(),
     })
+
+def robots_txt(request):
+
+    content = """
+User-agent: *
+Allow: /
+
+Disallow: /admin/
+Disallow: /dashboard/
+
+Sitemap: https://banshee-website.onrender.com/sitemap.xml
+"""
+
+    return HttpResponse(
+        content,
+        content_type="text/plain"
+    )

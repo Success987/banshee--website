@@ -1,11 +1,13 @@
 
 from django.urls import path
 from . import views
+from .views import robots_txt
 
 urlpatterns = [
 
     # Home Page
     path('', views.home, name='home'),
+    path('robots.txt', robots_txt, name='robots_txt'),
 
     # Dashboard
     path('dashboard/', views.dashboard, name='dashboard'),
