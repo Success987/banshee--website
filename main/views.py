@@ -336,10 +336,9 @@ def task_list(request):
         'projects': Project.objects.all(),
     })
 
-def robots_txt(request):
 
-    content = """
-User-agent: *
+def robots_txt(request):
+    content = """User-agent: *
 Allow: /
 
 Disallow: /admin/
@@ -347,8 +346,7 @@ Disallow: /dashboard/
 
 Sitemap: https://banshee-website.onrender.com/sitemap.xml
 """
+    response = HttpResponse(content, content_type="text/plain")
+    response["Cache-Control"] = "no-cache, no-store, must-revalidate"
+    return response
 
-    return HttpResponse(
-        content,
-        content_type="text/plain"
-    )
